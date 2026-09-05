@@ -32,8 +32,6 @@ export default function Skills() {
   const practicesSkills = [
     "Clean Code Practices",
     "Restful API",
-    "UX Research & Design Thinking",
-    "Agile Project Development Method",
     "Testing",
     "Vibe coding for efficient delivery",
     "Pixel-perfect Front-end UI Coded",
